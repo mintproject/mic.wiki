@@ -12,6 +12,9 @@ cp /ws/.env.docker /ws/env.env
 ```bash
 Please, run your Model Component.
 (mintdt) root@0249d753796a:/tmp/mint# pip install mic
+
+pip3 install git+https://github.com/mintproject/mic.git@release_v1.5.0
+pip install reprozip
 ```
 
 3. Trace the topoflow execution
